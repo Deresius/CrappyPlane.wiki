@@ -8,6 +8,6 @@
 
 CrappyPlane is currently available in a debug build only.
 
-Required Software:
+### Required Software:
 * CrappyPlane code
 * Java 9 JRE
