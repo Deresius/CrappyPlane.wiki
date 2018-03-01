@@ -1,6 +1,13 @@
-# Welcome to the CrappyPlane wiki!
+# Welcome To The CrappyPlane Wiki!
+
+## Description
+
+
 
 ## Installation Details
-Required software:
+
+CrappyPlane is currently available in a debug build only.
+
+Required Software:
 * CrappyPlane code
-* Java 9
+* Java 9 JRE
