@@ -4,7 +4,7 @@ This wiki will document the requirements and manual testing for each component o
 
 ## Description
 
-
+Similar to FlappyBird, use the space bar to see how far you can go before colliding with a hot air balloon or the ground.
 
 ## Installation Details
 
