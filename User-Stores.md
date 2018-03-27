@@ -1,2 +1,0 @@
-## CrappyPlane User Stories
-
