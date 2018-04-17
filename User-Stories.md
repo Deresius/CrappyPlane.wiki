@@ -10,3 +10,12 @@
 
 * Distance units are worth one point
   + Given the plane is progressing, when the plane moves forward a unit of distance, then a point is awarded to the player (counting up on screen).
+
+
+
+## Story 2 - As a Player, I want a background, so that I may visualize the plane moving forward.
+### Acceptance Criteria
+1. As the plane is flying, a background scrolls by.
+### Acceptance Tests
+* Background Scrolls
+  + Given the plane is flying, when time progresses, then the background scrolls left.
