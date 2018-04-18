@@ -19,3 +19,15 @@
 ### Acceptance Tests
 * Background Scrolls
   + Given the plane is flying, when time progresses, then the background scrolls left.
+
+
+
+## Story 3 - As a Player, I want to control my altitude, so that the game can be played.
+### Acceptance Criteria
+1. Plane ascends.
+2. Plane descends.
+### Acceptance Tests
+* Plane Ascends
+  + Given the player is flying the plane, When the user is pressing the button/touching the screen, the plane ascends. (Slowly, its crappy)
+* Plane Descends
+  + Given the player is flying the plane, When the user is not pressing the button/touching the screen, the plane descends. (Quickly, its crappy)
